@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project", "Project\Project.csproj", "{81E056A5-4E73-4F88-BE48-D29DE4B94725}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Элементы решения", "Элементы решения", "{754FC069-D67B-A9D7-50A1-8D1CA196D8F1}"
+	ProjectSection(SolutionItems) = preProject
+		Project\bin\Debug\map.txt = Project\bin\Debug\map.txt
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81E056A5-4E73-4F88-BE48-D29DE4B94725}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81E056A5-4E73-4F88-BE48-D29DE4B94725}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81E056A5-4E73-4F88-BE48-D29DE4B94725}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81E056A5-4E73-4F88-BE48-D29DE4B94725}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {242BAC4A-D829-4C24-9D1D-59E30596D2CE}
+	EndGlobalSection
+EndGlobal
